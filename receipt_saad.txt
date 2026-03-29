@@ -1,0 +1,8 @@
+SEAT BOOKED SUCCESSFULLY
+Route: Rawalpindi -> Sialkot
+Bus No: 2
+Seat No: 10
+Timing: 1:45 PM
+Payment Method: EasyPaisa
+Amount Paid: Rs 2836
+------------------------------

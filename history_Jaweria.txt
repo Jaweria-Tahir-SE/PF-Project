@@ -1,0 +1,6 @@
+Route: Bahawalpur -> Mardan
+Bus No: 5
+Seat No: 4
+Timing: 10:30 AM
+Amount Paid: Rs 3141
+--------------------------------
